@@ -1,0 +1,285 @@
+:root {
+  --color0: #FFEFF6;  /* off white */
+  --color01: #000000;  /* black */
+  --color010: #FFFFFF;  /* white */
+  --color1: #FFCDB2;  /* cream */
+  --color3: #E5989B;  /* burnt pink */
+  --color4: #B5838D;  /* eggplant almost */
+  --color5: #6D6875;  /* deep gray */
+  --color6: #121212; /* cant remember why this is here - black */
+  --colorp: #5465ff;
+  --colormp: #788bff;
+  --colorlp: #9bb1ff75;
+  --colorg: #bfd7ff;
+  --colorlb: #e2fdff;
+}
+
+body {
+  display: flex;
+  background-image: url('assets/bunny_smite_banner.webp');
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Courier New', monospace;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  backdrop-filter: blur(.5rem);
+  -webkit-backdrop-filter: blur(.5rem);
+  width: 75%;
+  color: black;
+  border-radius: 2rem;
+  height: auto;
+  padding: .5rem 0rem 1.5rem 0rem;
+}
+
+.box {
+  justify-content: center;
+  background-color: var(--colorg);
+  width: 50%;
+  height: fit-content;
+}
+
+.blur {
+  filter: blur(.75rem);
+}
+
+.opacity {
+  opacity: .75;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: var(--color0);
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+
+  /* Position the tooltip */
+  position: absolute;
+  z-index: 1;
+  top: -5px;
+  left: 105%;
+
+  opacity: 0;
+  transition: opacity .75s;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+.post-it {
+  width: 14rem;
+  height: auto;
+  padding: .5rem;
+  margin: .5rem;
+  border: solid .2rem var(--colormp);
+  border-radius: .25rem;
+  background-color: var(--colorg);
+}
+
+.post-it-small {
+  width:fit-content;
+  height: auto;
+  padding: .125rem;
+  margin: .5rem;
+  border: solid .2rem var(--colormp);
+  border-radius: .25rem;
+  background-color: var(--colorg);
+}
+
+.contact {
+  position: absolute; 
+  left: 1rem; 
+  bottom: 1rem;
+}
+
+h1 {
+  display: flex;
+  font-size: XL;
+  justify-content: center;
+  margin: auto;
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
+  text-decoration: underline black solid auto;
+  margin: auto;
+}
+
+h3 {
+  text-decoration: underline black solid auto;
+  margin: auto;
+}
+
+p {
+  display: flex;
+  justify-content: center;
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: black;
+}
+
+.icon-box {
+  display: flex;
+  width: fit-space;
+  background-color: var(--colorg);
+  height: 2rem;
+  margin: .625rem 0rem auto 0rem;
+  padding: 0rem .5rem 0rem .5rem;
+  border-radius: .5rem;
+  box-sizing: border-box;
+  border: solid var(--colormp);
+}
+
+.icon {
+  display: inline-block;
+  color: var(--color0);
+  box-sizing: border-box;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.card {
+  width: 18.75rem;
+  margin: .625rem auto auto;
+  padding: 1.25rem;
+  border-radius: .5rem;
+  background-color: var(--colorg);
+  text-align: center;
+  border: solid var(--colormp);
+}
+
+.profile-pic {
+  width: 6.25rem;
+  height: 6.25rem;
+  border-radius: 50%;
+  outline: outset var(--colormp) .3rem;
+  margin: .5rem 1rem 1rem 1rem;
+}
+
+.button-hover {
+  display: inline-block;
+  border-radius: .5rem;
+  background-color: #00000000; /* not var color01! this has the added 00 for clear alpha! */
+  border: solid var(--color0);
+  color: var(--color0);
+  font-size: 1rem;
+  padding: .5rem;
+  width: 5rem;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: .5rem .25rem;
+}
+
+.button-hover span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button-hover span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: -2rem;
+  transition: 0.5s;
+}
+
+.button-hover:hover span {
+  padding-right: 1rem;
+}
+
+.button-hover:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+.nya {
+  border: .3rem outset;
+  border-color: var(--color01);
+  border-radius: .75rem;
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  animation: mymove 1s infinite;
+  animation-timing-function: ease-out;
+  animation-direction: alternate;
+}
+
+@keyframes mymove {
+  from {
+    bottom: .5rem;
+  }
+
+  to {
+    bottom: 1.75rem;
+  }
+}
+
+/* phones */
+@media (max-width: 600px) {
+
+  .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    backdrop-filter: blur(.5rem);
+    -webkit-backdrop-filter: blur(.5rem);
+    width: 100%;
+    color: black;
+
+  .nya {
+    position: inherit;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem auto;
+    animation: mymove 1s infinite;
+  }
+}
+
+.center-container {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.contact {
+  position: relative; 
+}

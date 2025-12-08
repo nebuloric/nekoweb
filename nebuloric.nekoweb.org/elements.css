@@ -1,0 +1,59 @@
+:root {
+    --color0: #FFEFF6;  /* off white */
+    --color01: #000000;  /* black */
+    --color010: #FFFFFF;  /* white */
+    --color1: #FFCDB2;  /* cream */
+    --color3: #E5989B;  /* burnt pink */
+    --color4: #B5838D;  /* eggplant almost */
+    --color5: #6D6875;  /* deep gray */
+    --color6: #121212; /* cant remember why this is here - black */
+    --colorp: #5465ff;
+    --colormp: #788bff;
+    --colorlp: #9bb1ff75;
+    --colorg: #bfd7ff;
+    --colorlb: #e2fdff;
+  }
+
+/* 
+    Don't use this file to edit your site style! Create a different CSS file for that.
+    This file defines how custom elements (like sitebox) will look like.
+    Setting CSS that breaks main nekoweb site on purpose is prohibited and may result in ban and site deletion! 
+*/
+
+/* Must start with ".site-box". Change how your website will appear on main nekoweb site: https://nekoweb.org/assets/siteboxes.png */
+.site-box {
+    text-align: center;
+    background-image: url(/assets/cookiebox.png); /* Only your-username.nekoweb.org URLs allowed, use FULL url to your file like https://your-username.nekoweb.org/your-username.nekoweb.org/bg.png */
+    background-repeat: no-repeat;
+    color: var(--colormp);
+    font-size: 12px;
+}
+.site-box > a > p {
+    color: var(--darkbrown);
+    font-weight: bold;
+}
+.site-box > a > span {
+    color: var(--darkbrown);
+}
+
+/* Style for your 'Follow on Nekoweb' button (<iframe src="https://nekoweb.org/frame/follow" frameborder="0" width="170" height="28"></iframe>) */
+.follow {
+
+}
+
+/* Style for your post box (must start with ".post-box") */
+.post-box {
+    background-color: var(--colorg);
+    border: 4px solid var(--colormp)
+    padding: 15px;
+    border-radius: 5px;
+    color: #634c53;
+    font-weight: normal;
+}
+
+.post-box .post-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
