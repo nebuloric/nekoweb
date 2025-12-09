@@ -1,17 +1,11 @@
 :root {
-    --color0: #FFEFF6;  /* off white */
-    --color01: #000000;  /* black */
-    --color010: #FFFFFF;  /* white */
-    --color1: #FFCDB2;  /* cream */
-    --color3: #E5989B;  /* burnt pink */
-    --color4: #B5838D;  /* eggplant almost */
-    --color5: #6D6875;  /* deep gray */
-    --color6: #121212; /* cant remember why this is here - black */
-    --colorp: #5465ff;
-    --colormp: #788bff;
-    --colorlp: #9bb1ff75;
-    --colorg: #bfd7ff;
-    --colorlb: #e2fdff;
+    --color1: #ffffff; /* white */
+    --color2: #000000; /* black */
+    --color3: #0A1C3D; /* navy blue */
+    --color4: #2868C6; /* blue */
+    --color5: #91D2F4; /* light blue */
+    --color6: #CDA2EA; /* almost fuschia */
+    --color7: #3F3381; /*  deep blue*/
   }
 
 /* 
