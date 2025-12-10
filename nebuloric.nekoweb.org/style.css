@@ -6,11 +6,6 @@
   --color5: #91D2F4; /* light blue */
   --color6: #CDA2EA; /* almost fuschia */
   --color7: #3F3381; /*  deep blue*/
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  justify-content: center;
   background: linear-gradient(35deg,var(--color7), var(--color4), var(--color5));
   width: 100%;
   margin: 0;
@@ -19,13 +14,20 @@
   box-sizing: border-box;
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
+}
+
 @font-face {
   font-family: externalFont;
   src: url(/fonts/Starla.otf);
 }
 
 .guestbook {
-  display: flex;
   width: 60%;
   height: 60rem;
   align-self: center;
@@ -35,14 +37,22 @@
 }
 
 .header {
+  display: flex;
   position: sticky;
   top: 0;
-  display: flex;
+  width: 100%;
+  max-width: 60%;
   height: 7rem;
-  border: var(--color2);
-  border-radius: 1rem;
   align-items: center;
   justify-content: space-around;
+}
+
+.temp {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  background-color: #a0c0e0;
 }
 
 .nav-button {
