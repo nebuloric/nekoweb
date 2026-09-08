@@ -1,147 +1,150 @@
 :root {
-  --color1: #ffffff; /* white */
-  --color2: #000000; /* black */
-  --color3: #0A1C3D; /* navy blue */
-  --color4: #2868C6; /* blue */
-  --color5: #91D2F4; /* light blue */
-  --color6: #CDA2EA; /* almost fuschia */
-  --color7: #3F3381; /*  deep blue*/
-  background: linear-gradient(35deg,var(--color7), var(--color4), var(--color5));
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;
-  box-sizing: border-box;
-}
-
-body {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  align-self: center;
-  justify-content: center;
+	--color1: #ffffff; /* white */
+	--color2: #000000; /* black */
+	--color3: #0a1c3d; /* navy blue */
+	--color4: #2868c6; /* blue */
+	--color5: #91d2f4; /* light blue */
+	--color6: #cda2ea; /* almost fuschia */
+	--color7: #3f3381; /* deep blue */
+	--color8: #a1a1a1; /* gray! */
+	--border: 0.25rem;
+	background: linear-gradient(
+		35deg,
+		var(--color7),
+		var(--color4),
+		var(--color5)
+	);
+	background-image: url(/assets/raincloud.webp);
+	background-repeat: no-repeat;
+	background-size: cover;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+	box-sizing: border-box;
 }
 
 @font-face {
-  font-family: externalFont;
-  src: url(/fonts/Starla.otf);
+	font-family: externalFont;
+	src: url(/fonts/Starla.otf);
 }
 
-.guestbook {
-  width: 60%;
-  height: 60rem;
-  align-self: center;
-  align-items: center;
-  justify-content: center;
-  border: 0;
+html {
+	font-family: monospace, Verdana, sans-serif;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 95%;
+	padding: 0 0 2rem 0;
+	background: rgba(0, 0, 0, 0.21);
+	border: var(--border) solid #000000;
+	border-radius: 2rem;
+	box-shadow: 0 0.5rem 4rem rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(0.5rem);
+	-webkit-backdrop-filter: blur(0.5rem);
 }
 
 .header {
-  display: flex;
-  position: sticky;
-  top: 0;
-  width: 100%;
-  max-width: 60%;
-  height: 7rem;
-  align-items: center;
-  justify-content: space-around;
+	display: flex;
+	position: sticky;
+	justify-content: space-around;
+	z-index: 9999;
+	top: 0;
+	width: 100%;
+	max-width: 60%;
+	height: 7rem;
+	backdrop-filter: blur(0.5rem);
+	-webkit-backdrop-filter: blur(0.5rem);
+	border: var(--border) solid #000000;
+	border-radius: 0 0 2rem 2rem;
 }
 
-.temp {
-  display: flex;
-  position: sticky;
-  top: 0;
-  z-index: 0;
-  background-color: #a0c0e0;
+.nav {
+	display: flex;
+	flex-flow: row wrap;
+	align-self: center;
 }
 
 .nav-button {
-  display: flex;
-  font-family: externalFont;
-  text-decoration: none;
-  color: var(--color1);
-  height: 5rem;
-  width: 7rem;
-  justify-content: center;
-  align-items: end;
-  font-size: 2.2rem;
-  -webkit-text-stroke: .125rem var(--color2);
-  background: url("/assets/cloud.png") center no-repeat;
-  background-size: contain;
+	display: flex;
+	z-index: 9999;
+	font-family: externalFont;
+	text-decoration: none;
+	color: var(--color1);
+	height: 5rem;
+	width: 7rem;
+	justify-content: center;
+	align-items: flex-end;
+	font-size: 2.2rem;
+	-webkit-text-stroke: 0.125rem var(--color2);
+	background: url("/assets/cloud.png") center no-repeat;
+	background-size: contain;
+	filter: drop-shadow(0 0 0.5rem var(--color1));
 }
 
 .button-text {
-  margin: .5rem;
+	margin: 0.5rem;
 }
-  
+
 .container {
-  display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  padding: .25rem;
-  width: 60%;
-  height: auto;
-  margin: 2rem auto;
-  border: .15rem solid var(--color2);
-  border-radius: 1rem;
-  background-color: var(--color4);
+	display: flex;
+	flex-flow: row wrap;
+	width: 100%;
+	max-width: 80%;
+	padding: 1rem;
+	margin: 1rem;
+	justify-content: space-around;
+	object-fit: contain;
+	-webkit-text-stroke: 0.125rem var(--color2);
+	filter: drop-shadow(0 0 0.5rem var(--color1));
 }
 
-.info {
-  display: flex;
-  height: 20rem;
-  margin: auto 1.5rem auto 1.5rem;
+.card {
+	display: flex;
+	justify-content: space-around;
+	object-fit: contain;
+	backdrop-filter: blur(0.5rem);
+	-webkit-backdrop-filter: blur(0.5rem);
+	border-radius: 2rem;
+	margin: 0.25rem;
 }
 
-.column {
-  display: flex;
-  flex: 50%;
-  justify-content: center;
-  align-items: center;
-  padding: 1rem;
-  margin: 1rem auto;
+.image {
+	height: 384px;
+	border-radius: 2rem;
+	border: var(--border) solid #000000;
 }
 
-.text-bg {
-  background-color: var(--color1);
-  border-radius: 1rem;
-  border: inset;
-  padding: 3rem;
+.guestbook {
+	width: 60%;
+	height: 60rem;
+	align-self: center;
+	align-items: center;
+	justify-content: center;
+	border: var(--border);
+	border-radius: 1.25rem;
 }
-  
-.main-image {
- border: .15rem solid var(--color2);
- border-radius: 1rem;
- max-height: 100%;
- max-width: 100%;
- object-fit: scale-down;
+
+.chatroom {
+	width: 60%;
+	height: 30rem;
+	align-self: center;
+	align-items: center;
+	justify-content: center;
+	border: 0;
+}
+
+.spotify {
+	display: flex;
+	align-self: center;
+	align-items: center;
+	width: auto;
+	border: var(--border) solid #000000;
+	border-radius: 1.75rem;
+	filter: drop-shadow(0 0 0.5rem var(--color1));
 }
 /*                   RAIN                  */
-.rain-container {
-  position: absolute; /* or fixed, depending on desired behavior */
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  overflow: hidden; /* To prevent raindrops from appearing outside the container */
-  pointer-events: none; /* To allow interaction with elements beneath the rain */
-}
-
-.raindrop {
-  position: absolute;
-  background-color: #a0c0e0; /* Light blue/grey for raindrops */
-  width: 2px;
-  height: 20px;
-  opacity: 0.6;
-  animation: fall linear infinite; /* Animation for falling effect */
-}
-
-@keyframes fall {
-  from {
-    transform: translateY(-100px); /* Start above the container */
-  }
-  to {
-    transform: translateY(100vh); /* Fall beyond the viewport */
-  }
-}
+/* need to redo later, previous version did not work and had pixels instead of rem smh */
